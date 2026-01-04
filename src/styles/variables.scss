@@ -1,0 +1,103 @@
+// ========================================
+// Brand Colors - Yashvi Mishra Design Studio
+// ========================================
+
+$eerie-black: #1f1f1f;
+$burnt-maroon: #67160e;
+$gray-green: #767b65;
+$soft-taupe: #b8a79d;
+$muted-sand: #ddccc4;
+$off-white: #fff8f8;
+
+// Semantic Color Aliases
+$color-text-primary: $eerie-black;
+$color-text-secondary: $gray-green;
+$color-text-accent: $burnt-maroon;
+$color-bg-primary: $off-white;
+$color-bg-secondary: $muted-sand;
+$color-bg-tertiary: $soft-taupe;
+
+// ========================================
+// Typography
+// ========================================
+
+$font-family-base: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+$font-weight-light: 300;
+$font-weight-regular: 400;
+$font-weight-medium: 500;
+
+$font-size-xs: 0.75rem;    // 12px
+$font-size-sm: 0.875rem;   // 14px
+$font-size-base: 1rem;     // 16px
+$font-size-md: 1.125rem;   // 18px
+$font-size-lg: 1.5rem;     // 24px
+$font-size-xl: 2rem;       // 32px
+$font-size-2xl: 2.5rem;    // 40px
+$font-size-3xl: 3rem;      // 48px
+$font-size-4xl: 4rem;      // 64px
+
+$letter-spacing-tight: -0.02em;
+$letter-spacing-normal: 0;
+$letter-spacing-wide: 0.1em;
+$letter-spacing-wider: 0.2em;
+$letter-spacing-widest: 0.3em;
+
+$line-height-tight: 1.1;
+$line-height-snug: 1.25;
+$line-height-normal: 1.5;
+$line-height-relaxed: 1.75;
+
+// ========================================
+// Spacing
+// ========================================
+
+$spacing-xs: 0.5rem;    // 8px
+$spacing-sm: 1rem;      // 16px
+$spacing-md: 1.5rem;    // 24px
+$spacing-lg: 2rem;      // 32px
+$spacing-xl: 3rem;      // 48px
+$spacing-2xl: 4rem;     // 64px
+$spacing-3xl: 6rem;     // 96px
+$spacing-4xl: 8rem;     // 128px
+
+// ========================================
+// Breakpoints
+// ========================================
+
+$breakpoint-sm: 576px;
+$breakpoint-md: 768px;
+$breakpoint-lg: 992px;
+$breakpoint-xl: 1200px;
+$breakpoint-2xl: 1440px;
+
+// ========================================
+// Layout
+// ========================================
+
+$container-max-width: 1400px;
+$container-padding: $spacing-md;
+
+// ========================================
+// Transitions
+// ========================================
+
+$transition-fast: 150ms ease;
+$transition-base: 300ms ease;
+$transition-slow: 500ms ease;
+$transition-slower: 800ms ease;
+
+// ========================================
+// Shadows
+// ========================================
+
+$shadow-sm: 0 1px 3px rgba($eerie-black, 0.08);
+$shadow-md: 0 4px 12px rgba($eerie-black, 0.1);
+$shadow-lg: 0 8px 30px rgba($eerie-black, 0.12);
+
+// ========================================
+// Z-Index Scale
+// ========================================
+
+$z-index-header: 100;
+$z-index-overlay: 200;
+$z-index-modal: 300;

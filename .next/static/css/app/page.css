@@ -1,0 +1,2066 @@
+/*!****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[9].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[9].use[3]!./node_modules/next/dist/build/webpack/loaders/resolve-url-loader/index.js??ruleSet[1].rules[14].oneOf[9].use[4]!./node_modules/next/dist/compiled/sass-loader/cjs.js??ruleSet[1].rules[14].oneOf[9].use[5]!./src/components/home/AllWrappedUp.module.scss ***!
+  \****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+.AllWrappedUp_section__Ixpuu {
+  padding: 8rem 1.5rem;
+  background-color: #1f1f1f;
+  color: #fff8f8;
+}
+@media (min-width: 992px) {
+  .AllWrappedUp_section__Ixpuu {
+    padding: 12rem 3rem;
+  }
+}
+
+.AllWrappedUp_container__kd8zW {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.AllWrappedUp_header__vlY4T {
+  text-align: center;
+  margin-bottom: 6rem;
+}
+
+.AllWrappedUp_label__Mp8Xu {
+  display: block;
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #67160e;
+  margin-bottom: 1rem;
+}
+
+.AllWrappedUp_title__YVy_E {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 2.5rem;
+  font-weight: 300;
+  letter-spacing: 0.1em;
+  color: #fff8f8;
+  margin-bottom: 1rem;
+}
+@media (min-width: 992px) {
+  .AllWrappedUp_title__YVy_E {
+    font-size: 3rem;
+  }
+}
+
+.AllWrappedUp_subtitle__rgbA7 {
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 300;
+  color: rgba(255, 248, 248, 0.7);
+  letter-spacing: 0.1em;
+}
+
+.AllWrappedUp_optionsGrid__CZgbQ {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-gap: 2rem;
+  gap: 2rem;
+}
+@media (min-width: 768px) {
+  .AllWrappedUp_optionsGrid__CZgbQ {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.AllWrappedUp_optionCard__stPEt {
+  padding: 3rem;
+  border: 1px solid rgba(255, 248, 248, 0.15);
+  transition: all 300ms ease;
+}
+.AllWrappedUp_optionCard__stPEt:hover {
+  border-color: rgba(103, 22, 14, 0.5);
+  background-color: rgba(255, 248, 248, 0.02);
+}
+
+.AllWrappedUp_optionNumber__5A8O0 {
+  display: block;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 300;
+  color: #67160e;
+  margin-bottom: 1.5rem;
+}
+
+.AllWrappedUp_optionTitle__zp5Sr {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 2rem;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  color: #fff8f8;
+  margin-bottom: 1rem;
+}
+
+.AllWrappedUp_optionDescription__hEBgS {
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 300;
+  line-height: 1.75;
+  color: rgba(255, 248, 248, 0.7);
+  margin-bottom: 1.5rem;
+}
+
+.AllWrappedUp_optionCta__r1dGy {
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #67160e;
+  text-decoration: none;
+  transition: color 300ms ease;
+}
+.AllWrappedUp_optionCta__r1dGy:hover {
+  color: #fff8f8;
+}
+
+.AllWrappedUp_contactBlock__PIeDG {
+  margin-top: 6rem;
+  padding-top: 4rem;
+  border-top: 1px solid rgba(255, 248, 248, 0.1);
+  text-align: center;
+}
+
+.AllWrappedUp_contactText__oV4Ug {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.5rem;
+  font-style: italic;
+  font-weight: 300;
+  color: rgba(255, 248, 248, 0.8);
+  margin-bottom: 2rem;
+}
+@media (min-width: 992px) {
+  .AllWrappedUp_contactText__oV4Ug {
+    font-size: 2rem;
+  }
+}
+
+.AllWrappedUp_contactButton__pENEH {
+  display: inline-block;
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #fff8f8;
+  padding: 1rem 3rem;
+  border: 1px solid #fff8f8;
+  text-decoration: none;
+  transition: all 300ms ease;
+}
+.AllWrappedUp_contactButton__pENEH:hover {
+  background-color: #fff8f8;
+  color: #1f1f1f;
+}
+/*!*******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[9].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[9].use[3]!./node_modules/next/dist/build/webpack/loaders/resolve-url-loader/index.js??ruleSet[1].rules[14].oneOf[9].use[4]!./node_modules/next/dist/compiled/sass-loader/cjs.js??ruleSet[1].rules[14].oneOf[9].use[5]!./src/components/home/GiftingEmporium.module.scss ***!
+  \*******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+.GiftingEmporium_section__KTaSZ {
+  padding: 6rem 1.5rem;
+  background-color: #ddccc4;
+}
+@media (min-width: 992px) {
+  .GiftingEmporium_section__KTaSZ {
+    padding: 8rem 3rem;
+  }
+}
+
+.GiftingEmporium_container__ftNRt {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.GiftingEmporium_header__Ivav4 {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+@media (min-width: 992px) {
+  .GiftingEmporium_header__Ivav4 {
+    margin-bottom: 6rem;
+  }
+}
+
+.GiftingEmporium_label__4m8BH {
+  display: block;
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #67160e;
+  margin-bottom: 1rem;
+}
+
+.GiftingEmporium_title__6CZXw {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 2.5rem;
+  font-weight: 300;
+  letter-spacing: 0.1em;
+  color: #1f1f1f;
+  margin-bottom: 1rem;
+}
+@media (min-width: 992px) {
+  .GiftingEmporium_title__6CZXw {
+    font-size: 3rem;
+  }
+}
+
+.GiftingEmporium_subtitle__8ePjq {
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 300;
+  color: #767b65;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.GiftingEmporium_grid__Lc_8N {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-gap: 3rem;
+  gap: 3rem;
+}
+@media (min-width: 768px) {
+  .GiftingEmporium_grid__Lc_8N {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+}
+@media (min-width: 992px) {
+  .GiftingEmporium_grid__Lc_8N {
+    gap: 3rem;
+  }
+}
+
+.GiftingEmporium_card__PfNlx {
+  position: relative;
+  background-color: #fff8f8;
+}
+
+.GiftingEmporium_cardLink__txyWq {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+.GiftingEmporium_cardLink__txyWq:hover .GiftingEmporium_image__e9CWQ {
+  transform: scale(1.05);
+}
+.GiftingEmporium_cardLink__txyWq:hover .GiftingEmporium_cardTitle__Ee5DM {
+  color: #67160e;
+}
+
+.GiftingEmporium_imageWrapper__PXyJo {
+  position: relative;
+  aspect-ratio: 4/5;
+  overflow: hidden;
+  background-color: #b8a79d;
+}
+
+.GiftingEmporium_image__e9CWQ {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 500ms ease;
+}
+
+.GiftingEmporium_imageOverlay__EhlvI {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, transparent 60%, rgba(31, 31, 31, 0.1) 100%);
+}
+
+.GiftingEmporium_cardContent__cPjyq {
+  padding: 2rem;
+}
+
+.GiftingEmporium_cardSubtitle__CtbE9 {
+  display: block;
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #67160e;
+  margin-bottom: 0.5rem;
+}
+
+.GiftingEmporium_cardTitle__Ee5DM {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 2rem;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  color: #1f1f1f;
+  margin-bottom: 0.5rem;
+  transition: color 300ms ease;
+}
+@media (min-width: 992px) {
+  .GiftingEmporium_cardTitle__Ee5DM {
+    font-size: 2.5rem;
+  }
+}
+
+.GiftingEmporium_cardDescription__9CWVd {
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 300;
+  color: #767b65;
+  margin-bottom: 1.5rem;
+  line-height: 1.75;
+}
+
+.GiftingEmporium_featuresList__wAYF1 {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.GiftingEmporium_featuresList__wAYF1 li {
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 300;
+  color: #767b65;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid rgba(221, 204, 196, 0.5);
+}
+.GiftingEmporium_featuresList__wAYF1 li:last-child {
+  border-bottom: none;
+}
+
+.GiftingEmporium_designedFor__Qy2Jm {
+  margin-top: 6rem;
+  text-align: center;
+  padding-top: 4rem;
+  border-top: 1px solid rgba(31, 31, 31, 0.1);
+}
+
+.GiftingEmporium_designedForTitle__wJcSS {
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #767b65;
+  margin-bottom: 1.5rem;
+}
+
+.GiftingEmporium_audienceList__TCthb {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.GiftingEmporium_audienceTag__KsCeF {
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 300;
+  letter-spacing: 0.1em;
+  color: #1f1f1f;
+  padding: 0.5rem 1.5rem;
+  border: 1px solid rgba(31, 31, 31, 0.2);
+  background-color: rgba(255, 248, 248, 0.5);
+}
+
+.GiftingEmporium_ctaSection__kTQVF {
+  margin-top: 4rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+@media (min-width: 768px) {
+  .GiftingEmporium_ctaSection__kTQVF {
+    flex-direction: row;
+    justify-content: center;
+    gap: 2rem;
+  }
+}
+
+.GiftingEmporium_ctaButton__DLXzV {
+  display: inline-block;
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #fff8f8;
+  background-color: #1f1f1f;
+  padding: 1rem 3rem;
+  text-decoration: none;
+  transition: all 300ms ease;
+}
+.GiftingEmporium_ctaButton__DLXzV:hover {
+  background-color: #67160e;
+}
+
+.GiftingEmporium_ctaLink__dCUZe {
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 300;
+  color: #767b65;
+  text-decoration: none;
+  transition: color 300ms ease;
+}
+.GiftingEmporium_ctaLink__dCUZe:hover {
+  color: #67160e;
+}
+/*!********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[9].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[9].use[3]!./node_modules/next/dist/build/webpack/loaders/resolve-url-loader/index.js??ruleSet[1].rules[14].oneOf[9].use[4]!./node_modules/next/dist/compiled/sass-loader/cjs.js??ruleSet[1].rules[14].oneOf[9].use[5]!./src/components/home/Hero.module.scss ***!
+  \********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+.Hero_hero___J1Zp {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  min-height: 600px;
+  max-height: 1200px;
+  overflow: hidden;
+}
+
+.Hero_imageWrapper__9wsmy {
+  position: absolute;
+  inset: 0;
+}
+.Hero_imageWrapper__9wsmy::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(135deg, rgba(31, 31, 31, 0.4) 0%, rgba(103, 22, 14, 0.2) 50%, rgba(31, 31, 31, 0.5) 100%);
+}
+
+.Hero_image__kACa0 {
+  object-fit: cover;
+  filter: grayscale(30%) contrast(1.05) brightness(0.95);
+  transform: scale(1.02);
+  transition: transform 8s ease-out;
+}
+.Hero_image__kACa0:hover {
+  transform: scale(1);
+}
+
+.Hero_overlay__mqOVR {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: radial-gradient(ellipse at center, transparent 0%, rgba(31, 31, 31, 0.3) 100%), linear-gradient(to bottom, rgba(31, 31, 31, 0.2) 0%, transparent 30%, transparent 70%, rgba(31, 31, 31, 0.4) 100%);
+}
+
+.Hero_content__5nOyY {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 1.5rem;
+}
+
+.Hero_script__Nnqbq {
+  width: 90%;
+  max-width: 700px;
+  height: auto;
+}
+@media (min-width: 768px) {
+  .Hero_script__Nnqbq {
+    max-width: 900px;
+  }
+}
+@media (min-width: 992px) {
+  .Hero_script__Nnqbq {
+    max-width: 1000px;
+  }
+}
+
+.Hero_scriptText__jM3nO {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 32px;
+  font-style: italic;
+  font-weight: 300;
+  fill: #fff8f8;
+  letter-spacing: 0.08em;
+  text-shadow: 0 2px 20px rgba(31, 31, 31, 0.3);
+}
+@media (min-width: 768px) {
+  .Hero_scriptText__jM3nO {
+    font-size: 44px;
+  }
+}
+@media (min-width: 992px) {
+  .Hero_scriptText__jM3nO {
+    font-size: 56px;
+  }
+}
+
+.Hero_scrollIndicator__8ISQk {
+  position: absolute;
+  bottom: 3rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  color: #fff8f8;
+  opacity: 0.7;
+  animation: Hero_subtleFloat__OR3KS 2s ease-in-out infinite;
+}
+@keyframes Hero_subtleFloat__OR3KS {
+  0%, 100% {
+    transform: translateX(-50%) translateY(0);
+  }
+  50% {
+    transform: translateX(-50%) translateY(8px);
+  }
+}
+
+.Hero_scrollLine__BMQ5O {
+  width: 1px;
+  height: 40px;
+  background: linear-gradient(to bottom, #fff8f8, transparent);
+}
+
+.Hero_scrollText__MkWVr {
+  font-size: 0.75rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+}
+/*!*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[9].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[9].use[3]!./node_modules/next/dist/build/webpack/loaders/resolve-url-loader/index.js??ruleSet[1].rules[14].oneOf[9].use[4]!./node_modules/next/dist/compiled/sass-loader/cjs.js??ruleSet[1].rules[14].oneOf[9].use[5]!./src/components/home/InstagramGrid.module.scss ***!
+  \*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+@charset "UTF-8";
+.InstagramGrid_section__ddePP {
+  padding: 6rem 0;
+  background-color: #ddccc4;
+}
+@media (min-width: 992px) {
+  .InstagramGrid_section__ddePP {
+    padding: 8rem 0;
+  }
+}
+
+.InstagramGrid_container__Dv_H7 {
+  max-width: 100%;
+}
+
+.InstagramGrid_header__gUbgf {
+  text-align: center;
+  margin-bottom: 3rem;
+  padding: 0 1.5rem;
+}
+@media (min-width: 992px) {
+  .InstagramGrid_header__gUbgf {
+    margin-bottom: 4rem;
+  }
+}
+
+.InstagramGrid_label__rG3pB {
+  display: block;
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #67160e;
+  margin-bottom: 1rem;
+}
+
+.InstagramGrid_title__Lb5v9 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 300;
+  font-style: italic;
+  letter-spacing: 0.1em;
+  color: #1f1f1f;
+}
+@media (min-width: 768px) {
+  .InstagramGrid_title__Lb5v9 {
+    font-size: 2rem;
+  }
+}
+.InstagramGrid_title__Lb5v9 a {
+  color: #67160e;
+  text-decoration: none;
+  transition: opacity 300ms ease;
+}
+.InstagramGrid_title__Lb5v9 a:hover {
+  opacity: 0.7;
+}
+
+.InstagramGrid_grid__AXDnb {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-gap: 3px;
+  gap: 3px;
+}
+@media (min-width: 768px) {
+  .InstagramGrid_grid__AXDnb {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media (min-width: 992px) {
+  .InstagramGrid_grid__AXDnb {
+    grid-template-columns: repeat(6, 1fr);
+    gap: 4px;
+  }
+}
+
+.InstagramGrid_item__WiD5K {
+  position: relative;
+  aspect-ratio: 1/1;
+  overflow: hidden;
+}
+
+.InstagramGrid_link__mJVRu {
+  display: block;
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+.InstagramGrid_link__mJVRu:hover .InstagramGrid_image__8mdDR {
+  transform: scale(1.08);
+  filter: grayscale(0%);
+}
+.InstagramGrid_link__mJVRu:hover .InstagramGrid_overlay__f_J1l {
+  opacity: 1;
+}
+
+.InstagramGrid_image__8mdDR {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 500ms ease, filter 500ms ease;
+  filter: grayscale(20%);
+}
+
+.InstagramGrid_overlay__f_J1l {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(103, 22, 14, 0.1) 0%, rgba(31, 31, 31, 0.2) 100%);
+  opacity: 0;
+  transition: opacity 300ms ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.InstagramGrid_overlay__f_J1l::after {
+  content: "✦";
+  font-size: 1.5rem;
+  color: #fff8f8;
+  opacity: 0.8;
+}
+/*!******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[9].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[9].use[3]!./node_modules/next/dist/build/webpack/loaders/resolve-url-loader/index.js??ruleSet[1].rules[14].oneOf[9].use[4]!./node_modules/next/dist/compiled/sass-loader/cjs.js??ruleSet[1].rules[14].oneOf[9].use[5]!./src/components/home/JournalPreview.module.scss ***!
+  \******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+.JournalPreview_section__z34Be {
+  padding: 8rem 1.5rem;
+  background-color: #fff8f8;
+}
+@media (min-width: 992px) {
+  .JournalPreview_section__z34Be {
+    padding: 12rem 3rem;
+  }
+}
+
+.JournalPreview_container__B_qQD {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.JournalPreview_header__I8Uon {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+@media (min-width: 992px) {
+  .JournalPreview_header__I8Uon {
+    margin-bottom: 6rem;
+  }
+}
+
+.JournalPreview_label__7Ohhq {
+  display: block;
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #67160e;
+  margin-bottom: 1rem;
+}
+
+.JournalPreview_title__mQQeT {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 2.5rem;
+  font-weight: 300;
+  letter-spacing: 0.1em;
+  color: #1f1f1f;
+}
+@media (min-width: 992px) {
+  .JournalPreview_title__mQQeT {
+    font-size: 3rem;
+  }
+}
+
+.JournalPreview_posts__7P_SB {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-gap: 3rem;
+  gap: 3rem;
+  margin-bottom: 4rem;
+}
+@media (min-width: 768px) {
+  .JournalPreview_posts__7P_SB {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+}
+@media (min-width: 992px) {
+  .JournalPreview_posts__7P_SB {
+    gap: 3rem;
+  }
+}
+
+.JournalPreview_post__gx3rr {
+  position: relative;
+}
+
+.JournalPreview_postLink__Dg3J0 {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+.JournalPreview_postLink__Dg3J0:hover .JournalPreview_image__pL25P {
+  transform: scale(1.03);
+}
+.JournalPreview_postLink__Dg3J0:hover .JournalPreview_postTitle__zlwKk {
+  color: #67160e;
+}
+
+.JournalPreview_imageWrapper__Gu7gS {
+  position: relative;
+  aspect-ratio: 16/10;
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+  background-color: #ddccc4;
+}
+
+.JournalPreview_image__pL25P {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 500ms ease;
+  filter: contrast(1.02);
+}
+
+.JournalPreview_postContent__4CAeW {
+  padding: 0 0.5rem;
+}
+
+.JournalPreview_date__E_Y6z {
+  display: block;
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 300;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #767b65;
+  margin-bottom: 1rem;
+}
+
+.JournalPreview_postTitle__zlwKk {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 2rem;
+  font-weight: 400;
+  letter-spacing: 0;
+  color: #1f1f1f;
+  margin-bottom: 1rem;
+  line-height: 1.3;
+  transition: color 300ms ease;
+}
+@media (min-width: 992px) {
+  .JournalPreview_postTitle__zlwKk {
+    font-size: 2.5rem;
+  }
+}
+
+.JournalPreview_excerpt__0K4cI {
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 300;
+  line-height: 1.75;
+  color: #767b65;
+}
+@media (min-width: 768px) {
+  .JournalPreview_excerpt__0K4cI {
+    font-size: 1rem;
+  }
+}
+
+.JournalPreview_viewAll__zbErR {
+  text-align: center;
+}
+
+.JournalPreview_viewAllLink__f8a0m {
+  display: inline-block;
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #1f1f1f;
+  padding: 1rem 2rem;
+  border: 1px solid #1f1f1f;
+  transition: all 300ms ease;
+}
+.JournalPreview_viewAllLink__f8a0m:hover {
+  background-color: #1f1f1f;
+  color: #fff8f8;
+}
+/*!*************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[9].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[9].use[3]!./node_modules/next/dist/build/webpack/loaders/resolve-url-loader/index.js??ruleSet[1].rules[14].oneOf[9].use[4]!./node_modules/next/dist/compiled/sass-loader/cjs.js??ruleSet[1].rules[14].oneOf[9].use[5]!./src/components/home/Manifesto.module.scss ***!
+  \*************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+@charset "UTF-8";
+.Manifesto_manifesto__R7oGE {
+  padding: 8rem 1.5rem;
+  background-color: #fff8f8;
+}
+@media (min-width: 992px) {
+  .Manifesto_manifesto__R7oGE {
+    padding: 12rem 3rem;
+  }
+}
+
+.Manifesto_container__wPqy0 {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.Manifesto_label__jSiiY {
+  display: block;
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #67160e;
+  margin-bottom: 4rem;
+}
+
+.Manifesto_quote__oWI8I {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 2rem;
+  font-style: italic;
+  font-weight: 300;
+  line-height: 1.5;
+  color: #1f1f1f;
+  margin: 0 0 3rem;
+}
+@media (min-width: 768px) {
+  .Manifesto_quote__oWI8I {
+    font-size: 2.5rem;
+  }
+}
+@media (min-width: 992px) {
+  .Manifesto_quote__oWI8I {
+    font-size: 2.75rem;
+    line-height: 1.4;
+  }
+}
+
+.Manifesto_divider__TzAZh {
+  width: 60px;
+  height: 1px;
+  background-color: #67160e;
+  margin: 0 auto 3rem;
+  transform-origin: center;
+}
+
+.Manifesto_body__w8XZk p {
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 1rem;
+  font-weight: 300;
+  line-height: 1.75;
+  color: #767b65;
+  margin-bottom: 1.5rem;
+}
+@media (min-width: 768px) {
+  .Manifesto_body__w8XZk p {
+    font-size: 1.125rem;
+  }
+}
+.Manifesto_body__w8XZk p:last-child {
+  margin-bottom: 0;
+}
+.Manifesto_body__w8XZk p em {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-style: italic;
+  font-weight: 500;
+  color: #67160e;
+}
+
+.Manifesto_signature__rntNK {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.5rem;
+  font-style: italic;
+  font-weight: 400;
+  color: #767b65;
+  margin-top: 4rem;
+  letter-spacing: 0.1em;
+}
+
+.Manifesto_industryBlock__3Ijff {
+  margin-top: 8rem;
+  padding-top: 6rem;
+  border-top: 1px solid rgba(221, 204, 196, 0.8);
+  text-align: left;
+}
+@media (min-width: 992px) {
+  .Manifesto_industryBlock__3Ijff {
+    text-align: center;
+  }
+}
+
+.Manifesto_industryTitle__QwbEg {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 2rem;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  color: #1f1f1f;
+  margin-bottom: 1.5rem;
+}
+@media (min-width: 992px) {
+  .Manifesto_industryTitle__QwbEg {
+    font-size: 2.5rem;
+  }
+}
+
+.Manifesto_industryBody___9kHm {
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 1rem;
+  font-weight: 300;
+  line-height: 1.75;
+  color: #767b65;
+  margin-bottom: 2rem;
+  max-width: 700px;
+}
+@media (min-width: 992px) {
+  .Manifesto_industryBody___9kHm {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+.Manifesto_servicesList__EvYf5 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 2rem;
+  list-style: none;
+  padding: 0;
+  justify-content: flex-start;
+}
+@media (min-width: 992px) {
+  .Manifesto_servicesList__EvYf5 {
+    justify-content: center;
+  }
+}
+.Manifesto_servicesList__EvYf5 li {
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #67160e;
+  padding: 0.5rem 1rem;
+  border: 1px solid rgba(103, 22, 14, 0.3);
+}
+.Manifesto_servicesList__EvYf5 li::before {
+  content: "✓";
+  margin-right: 0.5rem;
+  opacity: 0.7;
+}
+/*!***********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[9].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[9].use[3]!./node_modules/next/dist/build/webpack/loaders/resolve-url-loader/index.js??ruleSet[1].rules[14].oneOf[9].use[4]!./node_modules/next/dist/compiled/sass-loader/cjs.js??ruleSet[1].rules[14].oneOf[9].use[5]!./src/components/home/Process.module.scss ***!
+  \***********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+.Process_section__c25zp {
+  position: relative;
+  height: 300vh;
+  background-color: #fff8f8;
+}
+
+.Process_stickyContainer__woTTV {
+  position: -webkit-sticky;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 3rem 1.5rem;
+  overflow: hidden;
+}
+@media (min-width: 992px) {
+  .Process_stickyContainer__woTTV {
+    padding: 4rem 3rem;
+  }
+}
+
+.Process_header__rRWU2 {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+@media (min-width: 992px) {
+  .Process_header__rRWU2 {
+    margin-bottom: 4rem;
+  }
+}
+
+.Process_label__ETu6a {
+  display: block;
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #67160e;
+  margin-bottom: 1rem;
+}
+
+.Process_title___LwwK {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 2.5rem;
+  font-weight: 300;
+  letter-spacing: 0.1em;
+  color: #1f1f1f;
+}
+@media (min-width: 992px) {
+  .Process_title___LwwK {
+    font-size: 3rem;
+  }
+}
+
+.Process_progressBar__ezbh7 {
+  width: 200px;
+  height: 2px;
+  background-color: rgba(221, 204, 196, 0.5);
+  margin: 0 auto 4rem;
+  overflow: hidden;
+}
+@media (min-width: 992px) {
+  .Process_progressBar__ezbh7 {
+    width: 300px;
+  }
+}
+
+.Process_progressFill__GHCkh {
+  width: 100%;
+  height: 100%;
+  background-color: #67160e;
+  transform-origin: left;
+}
+
+.Process_stepsViewport__gavpV {
+  width: 100%;
+  overflow: hidden;
+}
+
+.Process_stepsTrack__78BIe {
+  display: flex;
+  width: 300%;
+}
+
+.Process_step___QbLD {
+  flex: 0 0 33.333%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  position: relative;
+}
+@media (min-width: 992px) {
+  .Process_step___QbLD {
+    padding: 3rem;
+  }
+}
+
+.Process_stepInner__I665b {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 400px;
+}
+@media (min-width: 992px) {
+  .Process_stepInner__I665b {
+    flex-direction: row;
+    text-align: left;
+    max-width: 500px;
+    gap: 3rem;
+  }
+}
+
+.Process_stepNumber__KsFl9 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 2.5rem;
+  font-weight: 300;
+  color: #67160e;
+  border: 1px solid rgba(103, 22, 14, 0.3);
+  border-radius: 50%;
+  margin-bottom: 2rem;
+  flex-shrink: 0;
+}
+@media (min-width: 992px) {
+  .Process_stepNumber__KsFl9 {
+    width: 100px;
+    height: 100px;
+    font-size: 3rem;
+    margin-bottom: 0;
+  }
+}
+
+.Process_stepContent__Z_rPG {
+  flex: 1 1;
+}
+
+.Process_stepTitle__4TFk8 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 2rem;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  color: #1f1f1f;
+  margin-bottom: 1rem;
+}
+@media (min-width: 992px) {
+  .Process_stepTitle__4TFk8 {
+    font-size: 2.5rem;
+  }
+}
+
+.Process_stepDescription__OY45A {
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 300;
+  line-height: 1.75;
+  color: #767b65;
+}
+@media (min-width: 992px) {
+  .Process_stepDescription__OY45A {
+    font-size: 1rem;
+  }
+}
+
+.Process_connector__qcsj5 {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  width: 60px;
+  height: 1px;
+  background: linear-gradient(90deg, #67160e, rgba(103, 22, 14, 0.3));
+  transform: translateY(-50%);
+}
+@media (min-width: 992px) {
+  .Process_connector__qcsj5 {
+    width: 100px;
+  }
+}
+
+.Process_indicators__1k_PO {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 3rem;
+}
+
+.Process_indicator__vMJ5s {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #67160e;
+}
+@media (min-width: 992px) {
+  .Process_indicator__vMJ5s {
+    width: 10px;
+    height: 10px;
+  }
+}
+/*!***************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[9].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[9].use[3]!./node_modules/next/dist/build/webpack/loaders/resolve-url-loader/index.js??ruleSet[1].rules[14].oneOf[9].use[4]!./node_modules/next/dist/compiled/sass-loader/cjs.js??ruleSet[1].rules[14].oneOf[9].use[5]!./src/components/home/ProductRail.module.scss ***!
+  \***************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+.ProductRail_section__n5HK2 {
+  padding: 6rem 1.5rem;
+  background-color: #fff8f8;
+  overflow: hidden;
+}
+@media (min-width: 992px) {
+  .ProductRail_section__n5HK2 {
+    padding: 8rem 3rem;
+  }
+}
+
+.ProductRail_container__qzmSD {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.ProductRail_header__jN_5l {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+@media (min-width: 992px) {
+  .ProductRail_header__jN_5l {
+    margin-bottom: 6rem;
+  }
+}
+
+.ProductRail_label__fcytT {
+  display: block;
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #67160e;
+  margin-bottom: 1rem;
+}
+
+.ProductRail_title__UXNss {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 2.5rem;
+  font-weight: 300;
+  letter-spacing: 0.1em;
+  color: #1f1f1f;
+  margin-bottom: 0.5rem;
+}
+@media (min-width: 992px) {
+  .ProductRail_title__UXNss {
+    font-size: 3rem;
+  }
+}
+
+.ProductRail_subtitle__7HSX1 {
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 300;
+  color: #767b65;
+}
+
+.ProductRail_rail__EkPyH {
+  display: flex;
+  gap: 2rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: 1.5rem;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.ProductRail_rail__EkPyH::-webkit-scrollbar {
+  display: none;
+}
+
+.ProductRail_productCard__p3rl2 {
+  flex: 0 0 280px;
+  scroll-snap-align: start;
+  background-color: #ddccc4;
+}
+@media (min-width: 768px) {
+  .ProductRail_productCard__p3rl2 {
+    flex: 0 0 320px;
+  }
+}
+@media (min-width: 992px) {
+  .ProductRail_productCard__p3rl2 {
+    flex: 0 0 350px;
+  }
+}
+
+.ProductRail_productLink__m5GxX {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+.ProductRail_productLink__m5GxX:hover .ProductRail_image__OVMAf {
+  transform: scale(1.03);
+}
+.ProductRail_productLink__m5GxX:hover .ProductRail_productTitle__62gOP {
+  color: #67160e;
+}
+
+.ProductRail_imageWrapper__MXPkA {
+  position: relative;
+  aspect-ratio: 3/4;
+  overflow: hidden;
+  background-color: #b8a79d;
+}
+
+.ProductRail_image__OVMAf {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 500ms ease;
+}
+
+.ProductRail_productInfo__aRiie {
+  padding: 1.5rem;
+}
+
+.ProductRail_productCategory__qBE98 {
+  display: block;
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #67160e;
+  margin-bottom: 0.5rem;
+}
+
+.ProductRail_productTitle__62gOP {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  color: #1f1f1f;
+  margin-bottom: 0.5rem;
+  transition: color 300ms ease;
+}
+
+.ProductRail_productDescription__Rte1y {
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 300;
+  color: #767b65;
+  line-height: 1.75;
+  margin-bottom: 1rem;
+}
+
+.ProductRail_specsList__mqC_7 {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.ProductRail_specsList__mqC_7 li {
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 300;
+  color: #767b65;
+  padding: 0.5rem 0;
+}
+
+.ProductRail_viewAll__W2vml {
+  margin-top: 4rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+@media (min-width: 768px) {
+  .ProductRail_viewAll__W2vml {
+    flex-direction: row;
+    justify-content: center;
+    gap: 2rem;
+  }
+}
+
+.ProductRail_viewAllLink__N9dCj {
+  display: inline-block;
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #fff8f8;
+  background-color: #1f1f1f;
+  padding: 1rem 3rem;
+  text-decoration: none;
+  transition: all 300ms ease;
+}
+.ProductRail_viewAllLink__N9dCj:hover {
+  background-color: #67160e;
+}
+
+.ProductRail_browseLink__bdjP9 {
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 300;
+  color: #767b65;
+  text-decoration: none;
+  transition: color 300ms ease;
+}
+.ProductRail_browseLink__bdjP9:hover {
+  color: #67160e;
+}
+/*!****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[9].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[9].use[3]!./node_modules/next/dist/build/webpack/loaders/resolve-url-loader/index.js??ruleSet[1].rules[14].oneOf[9].use[4]!./node_modules/next/dist/compiled/sass-loader/cjs.js??ruleSet[1].rules[14].oneOf[9].use[5]!./src/components/home/VideoSection.module.scss ***!
+  \****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+.VideoSection_section__MJusa {
+  position: relative;
+  width: 100%;
+  height: 70vh;
+  min-height: 450px;
+  max-height: 800px;
+  overflow: hidden;
+  background-color: #1f1f1f;
+}
+
+.VideoSection_videoWrapper__oYU53 {
+  position: absolute;
+  inset: 0;
+}
+
+.VideoSection_video__567_R {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(20%) contrast(1.05);
+}
+
+.VideoSection_overlay__kWLlv {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at center, transparent 0%, rgba(31, 31, 31, 0.3) 100%), linear-gradient(to bottom, rgba(31, 31, 31, 0.2) 0%, transparent 30%, transparent 70%, rgba(31, 31, 31, 0.3) 100%);
+  pointer-events: none;
+}
+
+.VideoSection_section__MJusa::before,
+.VideoSection_section__MJusa::after {
+  content: "";
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  border: 1px solid rgba(255, 248, 248, 0.2);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.VideoSection_section__MJusa::before {
+  top: 2rem;
+  left: 2rem;
+  border-right: none;
+  border-bottom: none;
+}
+@media (min-width: 992px) {
+  .VideoSection_section__MJusa::before {
+    top: 3rem;
+    left: 3rem;
+    width: 80px;
+    height: 80px;
+  }
+}
+
+.VideoSection_section__MJusa::after {
+  bottom: 2rem;
+  right: 2rem;
+  border-left: none;
+  border-top: none;
+}
+@media (min-width: 992px) {
+  .VideoSection_section__MJusa::after {
+    bottom: 3rem;
+    right: 3rem;
+    width: 80px;
+    height: 80px;
+  }
+}
+/*!************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[9].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[9].use[3]!./node_modules/next/dist/build/webpack/loaders/resolve-url-loader/index.js??ruleSet[1].rules[14].oneOf[9].use[4]!./node_modules/next/dist/compiled/sass-loader/cjs.js??ruleSet[1].rules[14].oneOf[9].use[5]!./src/components/layout/Footer.module.scss ***!
+  \************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+.Footer_footer__Y540B {
+  background-color: #1f1f1f;
+  color: #fff8f8;
+  padding: 6rem 1.5rem;
+  margin-top: 0;
+}
+@media (min-width: 992px) {
+  .Footer_footer__Y540B {
+    padding: 8rem 3rem;
+  }
+}
+
+.Footer_container__QspiT {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.Footer_industryCta__gD8Lt {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.Footer_ctaTitle__GaZPO {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 2.5rem;
+  font-weight: 300;
+  letter-spacing: 0.1em;
+  color: #fff8f8;
+  margin-bottom: 1rem;
+}
+@media (min-width: 992px) {
+  .Footer_ctaTitle__GaZPO {
+    font-size: 3rem;
+  }
+}
+
+.Footer_ctaText__Bv_6R {
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 300;
+  color: rgba(255, 248, 248, 0.7);
+  margin-bottom: 2rem;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.Footer_ctaButton__OO0hP {
+  display: inline-block;
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #1f1f1f;
+  background-color: #fff8f8;
+  padding: 1rem 3rem;
+  text-decoration: none;
+  transition: all 300ms ease;
+}
+.Footer_ctaButton__OO0hP:hover {
+  background-color: #67160e;
+  color: #fff8f8;
+}
+
+.Footer_divider__IIVXT {
+  width: 60px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(255, 248, 248, 0.3), transparent);
+  margin: 4rem auto;
+}
+
+.Footer_newsletter__56Pnv {
+  text-align: center;
+  max-width: 500px;
+  margin: 0 auto 4rem;
+}
+
+.Footer_newsletterTitle__CRmZq {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 2rem;
+  font-weight: 300;
+  letter-spacing: 0.1em;
+  color: #fff8f8;
+  margin-bottom: 1rem;
+}
+
+.Footer_newsletterText__wG1Kv {
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 300;
+  color: rgba(255, 248, 248, 0.7);
+  margin-bottom: 2rem;
+  letter-spacing: 0.1em;
+}
+
+.Footer_form__PzWjL {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+@media (min-width: 576px) {
+  .Footer_form__PzWjL {
+    flex-direction: row;
+  }
+}
+
+.Footer_input__RTwhC {
+  flex: 1 1;
+  padding: 1rem 1.5rem;
+  border: 1px solid rgba(255, 248, 248, 0.3);
+  background-color: transparent;
+  color: #fff8f8;
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.875rem;
+  letter-spacing: 0.1em;
+  transition: border-color 300ms ease;
+}
+.Footer_input__RTwhC:focus {
+  border-color: #67160e;
+  outline: none;
+}
+.Footer_input__RTwhC::placeholder {
+  color: rgba(255, 248, 248, 0.5);
+}
+
+.Footer_submitButton__wuRGu {
+  padding: 1rem 2rem;
+  background-color: #67160e;
+  color: #fff8f8;
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  border: 1px solid #67160e;
+  transition: all 300ms ease;
+}
+.Footer_submitButton__wuRGu:hover {
+  background-color: transparent;
+  color: #fff8f8;
+}
+
+.Footer_bottom__zjlfB {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-gap: 3rem;
+  gap: 3rem;
+  text-align: center;
+}
+@media (min-width: 992px) {
+  .Footer_bottom__zjlfB {
+    grid-template-columns: 1fr 1fr 1fr;
+    text-align: left;
+  }
+}
+
+@media (min-width: 992px) {
+  .Footer_studioInfo__5TUOP {
+    text-align: left;
+  }
+}
+
+.Footer_studioName__aVl50 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.125rem;
+  font-weight: 400;
+  letter-spacing: 0.2em;
+  color: #fff8f8;
+  margin-bottom: 0.5rem;
+}
+
+.Footer_tagline__5eW5a {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 0.875rem;
+  font-style: italic;
+  color: #67160e;
+  margin-bottom: 0.5rem;
+}
+
+.Footer_description__UFZqB {
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 300;
+  color: rgba(255, 248, 248, 0.6);
+  letter-spacing: 0.1em;
+}
+
+@media (min-width: 992px) {
+  .Footer_services__FwB2i {
+    text-align: center;
+  }
+}
+
+.Footer_servicesTitle__0v63I {
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: rgba(255, 248, 248, 0.7);
+  margin-bottom: 1rem;
+}
+
+.Footer_servicesList__FGXJq {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.Footer_servicesList__FGXJq li {
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 300;
+  color: rgba(255, 248, 248, 0.6);
+  padding: 0.5rem 0;
+}
+
+.Footer_links___DGEW {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem 2rem;
+}
+@media (min-width: 992px) {
+  .Footer_links___DGEW {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-end;
+    gap: 1rem;
+  }
+}
+
+.Footer_link___KwkJ {
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: rgba(255, 248, 248, 0.8);
+  text-decoration: none;
+  position: relative;
+  transition: color 300ms ease;
+}
+.Footer_link___KwkJ::after {
+  content: "";
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background-color: #67160e;
+  transition: width 300ms ease;
+}
+.Footer_link___KwkJ:hover {
+  color: #fff8f8;
+}
+.Footer_link___KwkJ:hover::after {
+  width: 100%;
+}
+
+.Footer_copyright__kdrmK {
+  margin-top: 6rem;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255, 248, 248, 0.1);
+  text-align: center;
+}
+.Footer_copyright__kdrmK p {
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.75rem;
+  color: rgba(255, 248, 248, 0.5);
+  letter-spacing: 0.1em;
+}
+
+.Footer_industryNote__v4SOA {
+  margin-top: 0.5rem;
+  font-size: 0.75rem !important;
+  color: rgba(255, 248, 248, 0.3) !important;
+}
+/*!*************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[9].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[9].use[3]!./node_modules/next/dist/build/webpack/loaders/resolve-url-loader/index.js??ruleSet[1].rules[14].oneOf[9].use[4]!./node_modules/next/dist/compiled/sass-loader/cjs.js??ruleSet[1].rules[14].oneOf[9].use[5]!./src/components/layout/Marquee.module.scss ***!
+  \*************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+.Marquee_banner__OGqM2 {
+  position: fixed;
+  top: 68px;
+  left: 0;
+  right: 0;
+  z-index: 999;
+  background: rgba(30, 30, 30, 0.95);
+  -webkit-backdrop-filter: blur(8px);
+          backdrop-filter: blur(8px);
+  padding: 5px 0;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(-5px);
+  transition: all 0.3s;
+}
+.Marquee_banner__OGqM2.Marquee_visible__W6N3B {
+  opacity: 1;
+  transform: translateY(0);
+}
+.Marquee_banner__OGqM2::before, .Marquee_banner__OGqM2::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 40px;
+  z-index: 2;
+}
+.Marquee_banner__OGqM2::before {
+  left: 0;
+  background: linear-gradient(to right, rgba(30, 30, 30, 0.95), transparent);
+}
+.Marquee_banner__OGqM2::after {
+  right: 0;
+  background: linear-gradient(to left, rgba(30, 30, 30, 0.95), transparent);
+}
+@media (min-width: 768px) {
+  .Marquee_banner__OGqM2 {
+    top: 72px;
+    padding: 6px 0;
+  }
+}
+@media (min-width: 992px) {
+  .Marquee_banner__OGqM2 {
+    top: 78px;
+  }
+}
+
+.Marquee_track__YQNsX {
+  display: flex;
+  gap: 20px;
+  white-space: nowrap;
+}
+@media (min-width: 768px) {
+  .Marquee_track__YQNsX {
+    gap: 24px;
+  }
+}
+
+.Marquee_text__GXrL_ {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 10px;
+  font-weight: 300;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.85);
+}
+@media (min-width: 768px) {
+  .Marquee_text__GXrL_ {
+    font-size: 11px;
+    letter-spacing: 0.15em;
+  }
+}
+
+.Marquee_dot__LTLFl {
+  font-size: 5px;
+  color: #67160e;
+  opacity: 0.6;
+}
+@media (min-width: 768px) {
+  .Marquee_dot__LTLFl {
+    font-size: 6px;
+  }
+}
+/*!************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[9].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[9].use[3]!./node_modules/next/dist/build/webpack/loaders/resolve-url-loader/index.js??ruleSet[1].rules[14].oneOf[9].use[4]!./node_modules/next/dist/compiled/sass-loader/cjs.js??ruleSet[1].rules[14].oneOf[9].use[5]!./src/components/layout/Navbar.module.scss ***!
+  \************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+.Navbar_header___Z9a5 {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  padding: 1.5rem 1.5rem;
+  background: linear-gradient(to bottom, rgba(31, 31, 31, 0.3) 0%, transparent 100%);
+  transition: all 300ms ease;
+}
+.Navbar_header___Z9a5:not(.Navbar_scrolled__TYwl6) .Navbar_navLink__zzZtE,
+.Navbar_header___Z9a5:not(.Navbar_scrolled__TYwl6) .Navbar_logo__MrJKp,
+.Navbar_header___Z9a5:not(.Navbar_scrolled__TYwl6) .Navbar_logoText__vjZKX {
+  color: #fff8f8;
+  text-shadow: 0 1px 3px rgba(31, 31, 31, 0.3);
+}
+.Navbar_header___Z9a5:not(.Navbar_scrolled__TYwl6) .Navbar_logoSubtext__L09M3 {
+  color: rgba(255, 248, 248, 0.8);
+  text-shadow: 0 1px 3px rgba(31, 31, 31, 0.3);
+}
+.Navbar_header___Z9a5:not(.Navbar_scrolled__TYwl6) .Navbar_navLink__zzZtE::after {
+  background-color: #fff8f8;
+}
+.Navbar_header___Z9a5:not(.Navbar_scrolled__TYwl6) .Navbar_menuLine__3kThJ {
+  background-color: #fff8f8;
+  box-shadow: 0 1px 2px rgba(31, 31, 31, 0.3);
+}
+.Navbar_header___Z9a5.Navbar_scrolled__TYwl6 {
+  background: rgba(255, 248, 248, 0.97);
+  -webkit-backdrop-filter: blur(12px);
+          backdrop-filter: blur(12px);
+  padding: 1rem 1.5rem;
+  box-shadow: 0 1px 20px rgba(31, 31, 31, 0.08);
+}
+.Navbar_header___Z9a5.Navbar_scrolled__TYwl6 .Navbar_navLink__zzZtE,
+.Navbar_header___Z9a5.Navbar_scrolled__TYwl6 .Navbar_logo__MrJKp,
+.Navbar_header___Z9a5.Navbar_scrolled__TYwl6 .Navbar_logoText__vjZKX {
+  color: #1f1f1f;
+  text-shadow: none;
+}
+.Navbar_header___Z9a5.Navbar_scrolled__TYwl6 .Navbar_logoSubtext__L09M3 {
+  color: #67160e;
+  text-shadow: none;
+}
+.Navbar_header___Z9a5.Navbar_scrolled__TYwl6 .Navbar_menuLine__3kThJ {
+  background-color: #1f1f1f;
+  box-shadow: none;
+}
+@media (min-width: 992px) {
+  .Navbar_header___Z9a5 {
+    padding: 2rem 3rem;
+  }
+  .Navbar_header___Z9a5.Navbar_scrolled__TYwl6 {
+    padding: 1rem 3rem;
+  }
+}
+
+.Navbar_nav__wVrBC {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.Navbar_navLinks__YtMTV {
+  display: none;
+  align-items: center;
+  gap: 3rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+@media (min-width: 992px) {
+  .Navbar_navLinks__YtMTV {
+    display: flex;
+  }
+}
+
+.Navbar_navLink__zzZtE {
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  position: relative;
+  transition: all 300ms ease;
+}
+.Navbar_navLink__zzZtE::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 1px;
+  transition: width 300ms ease;
+}
+.Navbar_navLink__zzZtE:hover {
+  opacity: 0.8;
+}
+.Navbar_navLink__zzZtE:hover::after {
+  width: 80%;
+}
+
+.Navbar_logo__MrJKp {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  z-index: 201;
+  transition: all 300ms ease;
+}
+.Navbar_logo__MrJKp:hover {
+  transform: scale(1.02);
+  opacity: 0.9;
+}
+
+.Navbar_logoText__vjZKX {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.125rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  transition: all 300ms ease;
+}
+@media (min-width: 768px) {
+  .Navbar_logoText__vjZKX {
+    font-size: 1.5rem;
+  }
+}
+
+.Navbar_logoSubtext__L09M3 {
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 300;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  margin-top: 2px;
+  transition: all 300ms ease;
+}
+
+.Navbar_menuButton__9DUyo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  width: 32px;
+  height: 32px;
+  z-index: 201;
+}
+@media (min-width: 992px) {
+  .Navbar_menuButton__9DUyo {
+    display: none;
+  }
+}
+.Navbar_menuButton__9DUyo.Navbar_open__7X9hF .Navbar_menuLine__3kThJ {
+  background-color: #1f1f1f !important;
+  box-shadow: none !important;
+}
+.Navbar_menuButton__9DUyo.Navbar_open__7X9hF .Navbar_menuLine__3kThJ:first-child {
+  transform: rotate(45deg) translateY(5px);
+}
+.Navbar_menuButton__9DUyo.Navbar_open__7X9hF .Navbar_menuLine__3kThJ:last-child {
+  transform: rotate(-45deg) translateY(-5px);
+}
+
+.Navbar_menuLine__3kThJ {
+  width: 100%;
+  height: 1.5px;
+  transition: all 300ms ease;
+}
+
+.Navbar_overlay__03s_C {
+  position: fixed;
+  inset: 0;
+  background-color: #fff8f8;
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.Navbar_overlayLinks__DcbRS {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.Navbar_overlayLink__sSB7w {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 2rem;
+  font-weight: 300;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #1f1f1f;
+  padding: 1rem;
+  position: relative;
+}
+.Navbar_overlayLink__sSB7w::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 1px;
+  background-color: #67160e;
+  transition: width 300ms ease;
+}
+.Navbar_overlayLink__sSB7w:hover::after {
+  width: 60%;
+}
+@media (min-width: 768px) {
+  .Navbar_overlayLink__sSB7w {
+    font-size: 2.5rem;
+  }
+}

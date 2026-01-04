@@ -1,0 +1,157 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.section {
+    padding: $spacing-4xl $spacing-md;
+    background-color: $eerie-black;
+    color: $off-white;
+
+    @include lg {
+        padding: $spacing-4xl * 1.5 $spacing-xl;
+    }
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: $spacing-3xl;
+}
+
+.label {
+    display: block;
+    font-family: 'Inter', $font-family-base;
+    font-size: $font-size-xs;
+    font-weight: $font-weight-medium;
+    letter-spacing: $letter-spacing-widest;
+    text-transform: uppercase;
+    color: $burnt-maroon;
+    margin-bottom: $spacing-sm;
+}
+
+.title {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: $font-size-2xl;
+    font-weight: 300;
+    letter-spacing: $letter-spacing-wide;
+    color: $off-white;
+    margin-bottom: $spacing-sm;
+
+    @include lg {
+        font-size: $font-size-3xl;
+    }
+}
+
+.subtitle {
+    font-family: 'Inter', $font-family-base;
+    font-size: $font-size-sm;
+    font-weight: $font-weight-light;
+    color: rgba($off-white, 0.7);
+    letter-spacing: $letter-spacing-wide;
+}
+
+.optionsGrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: $spacing-lg;
+
+    @include md {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.optionCard {
+    padding: $spacing-xl;
+    border: 1px solid rgba($off-white, 0.15);
+    transition: all $transition-base;
+
+    &:hover {
+        border-color: rgba($burnt-maroon, 0.5);
+        background-color: rgba($off-white, 0.02);
+    }
+}
+
+.optionNumber {
+    display: block;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: $font-size-lg;
+    font-weight: 300;
+    color: $burnt-maroon;
+    margin-bottom: $spacing-md;
+}
+
+.optionTitle {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: $font-size-xl;
+    font-weight: 400;
+    letter-spacing: $letter-spacing-wide;
+    color: $off-white;
+    margin-bottom: $spacing-sm;
+}
+
+.optionDescription {
+    font-family: 'Inter', $font-family-base;
+    font-size: $font-size-sm;
+    font-weight: $font-weight-light;
+    line-height: $line-height-relaxed;
+    color: rgba($off-white, 0.7);
+    margin-bottom: $spacing-md;
+}
+
+.optionCta {
+    font-family: 'Inter', $font-family-base;
+    font-size: $font-size-xs;
+    font-weight: $font-weight-medium;
+    letter-spacing: $letter-spacing-wider;
+    text-transform: uppercase;
+    color: $burnt-maroon;
+    text-decoration: none;
+    transition: color $transition-base;
+
+    &:hover {
+        color: $off-white;
+    }
+}
+
+// Contact Block
+.contactBlock {
+    margin-top: $spacing-3xl;
+    padding-top: $spacing-2xl;
+    border-top: 1px solid rgba($off-white, 0.1);
+    text-align: center;
+}
+
+.contactText {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: $font-size-lg;
+    font-style: italic;
+    font-weight: 300;
+    color: rgba($off-white, 0.8);
+    margin-bottom: $spacing-lg;
+
+    @include lg {
+        font-size: $font-size-xl;
+    }
+}
+
+.contactButton {
+    display: inline-block;
+    font-family: 'Inter', $font-family-base;
+    font-size: $font-size-xs;
+    font-weight: $font-weight-medium;
+    letter-spacing: $letter-spacing-widest;
+    text-transform: uppercase;
+    color: $off-white;
+    padding: $spacing-sm $spacing-xl;
+    border: 1px solid $off-white;
+    text-decoration: none;
+    transition: all $transition-base;
+
+    &:hover {
+        background-color: $off-white;
+        color: $eerie-black;
+    }
+}

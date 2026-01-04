@@ -1,0 +1,164 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.section {
+    padding: $spacing-4xl $spacing-md;
+    background-color: $off-white;
+
+    @include lg {
+        padding: $spacing-4xl * 1.5 $spacing-xl;
+    }
+}
+
+.container {
+    max-width: $container-max-width;
+    margin: 0 auto;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: $spacing-2xl;
+
+    @include lg {
+        margin-bottom: $spacing-3xl;
+    }
+}
+
+.label {
+    display: block;
+    font-family: 'Inter', $font-family-base;
+    font-size: $font-size-xs;
+    font-weight: $font-weight-medium;
+    letter-spacing: $letter-spacing-widest;
+    text-transform: uppercase;
+    color: $burnt-maroon;
+    margin-bottom: $spacing-sm;
+}
+
+.title {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: $font-size-2xl;
+    font-weight: 300;
+    letter-spacing: $letter-spacing-wide;
+    color: $eerie-black;
+
+    @include lg {
+        font-size: $font-size-3xl;
+    }
+}
+
+.posts {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: $spacing-xl;
+    margin-bottom: $spacing-2xl;
+
+    @include md {
+        grid-template-columns: repeat(2, 1fr);
+        gap: $spacing-lg;
+    }
+
+    @include lg {
+        gap: $spacing-xl;
+    }
+}
+
+.post {
+    position: relative;
+}
+
+.postLink {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+
+    &:hover {
+        .image {
+            transform: scale(1.03);
+        }
+
+        .postTitle {
+            color: $burnt-maroon;
+        }
+    }
+}
+
+.imageWrapper {
+    position: relative;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    margin-bottom: $spacing-md;
+    background-color: $muted-sand;
+}
+
+.image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform $transition-slow;
+    filter: contrast(1.02);
+}
+
+.postContent {
+    padding: 0 $spacing-xs;
+}
+
+.date {
+    display: block;
+    font-family: 'Inter', $font-family-base;
+    font-size: $font-size-xs;
+    font-weight: $font-weight-light;
+    letter-spacing: $letter-spacing-wider;
+    text-transform: uppercase;
+    color: $gray-green;
+    margin-bottom: $spacing-sm;
+}
+
+.postTitle {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: $font-size-xl;
+    font-weight: 400;
+    letter-spacing: $letter-spacing-normal;
+    color: $eerie-black;
+    margin-bottom: $spacing-sm;
+    line-height: 1.3;
+    transition: color $transition-base;
+
+    @include lg {
+        font-size: $font-size-2xl;
+    }
+}
+
+.excerpt {
+    font-family: 'Inter', $font-family-base;
+    font-size: $font-size-sm;
+    font-weight: $font-weight-light;
+    line-height: $line-height-relaxed;
+    color: $gray-green;
+
+    @include md {
+        font-size: $font-size-base;
+    }
+}
+
+.viewAll {
+    text-align: center;
+}
+
+.viewAllLink {
+    display: inline-block;
+    font-family: 'Inter', $font-family-base;
+    font-size: $font-size-xs;
+    font-weight: $font-weight-medium;
+    letter-spacing: $letter-spacing-widest;
+    text-transform: uppercase;
+    color: $eerie-black;
+    padding: $spacing-sm $spacing-lg;
+    border: 1px solid $eerie-black;
+    transition: all $transition-base;
+
+    &:hover {
+        background-color: $eerie-black;
+        color: $off-white;
+    }
+}

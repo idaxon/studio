@@ -1,0 +1,255 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.section {
+    padding: $spacing-3xl $spacing-md;
+    background-color: $muted-sand;
+
+    @include lg {
+        padding: $spacing-4xl $spacing-xl;
+    }
+}
+
+.container {
+    max-width: $container-max-width;
+    margin: 0 auto;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: $spacing-2xl;
+
+    @include lg {
+        margin-bottom: $spacing-3xl;
+    }
+}
+
+.label {
+    display: block;
+    font-family: 'Inter', $font-family-base;
+    font-size: $font-size-xs;
+    font-weight: $font-weight-medium;
+    letter-spacing: $letter-spacing-widest;
+    text-transform: uppercase;
+    color: $burnt-maroon;
+    margin-bottom: $spacing-sm;
+}
+
+.title {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: $font-size-2xl;
+    font-weight: 300;
+    letter-spacing: $letter-spacing-wide;
+    color: $eerie-black;
+    margin-bottom: $spacing-sm;
+
+    @include lg {
+        font-size: $font-size-3xl;
+    }
+}
+
+.subtitle {
+    font-family: 'Inter', $font-family-base;
+    font-size: $font-size-sm;
+    font-weight: $font-weight-light;
+    color: $gray-green;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: $spacing-xl;
+
+    @include md {
+        grid-template-columns: repeat(3, 1fr);
+        gap: $spacing-lg;
+    }
+
+    @include lg {
+        gap: $spacing-xl;
+    }
+}
+
+.card {
+    position: relative;
+    background-color: $off-white;
+}
+
+.cardLink {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+
+    &:hover {
+        .image {
+            transform: scale(1.05);
+        }
+
+        .cardTitle {
+            color: $burnt-maroon;
+        }
+    }
+}
+
+.imageWrapper {
+    position: relative;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    background-color: $soft-taupe;
+}
+
+.image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform $transition-slow;
+}
+
+.imageOverlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, transparent 60%, rgba($eerie-black, 0.1) 100%);
+}
+
+.cardContent {
+    padding: $spacing-lg;
+}
+
+.cardSubtitle {
+    display: block;
+    font-family: 'Inter', $font-family-base;
+    font-size: $font-size-xs;
+    font-weight: $font-weight-medium;
+    letter-spacing: $letter-spacing-widest;
+    text-transform: uppercase;
+    color: $burnt-maroon;
+    margin-bottom: $spacing-xs;
+}
+
+.cardTitle {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: $font-size-xl;
+    font-weight: 400;
+    letter-spacing: $letter-spacing-wide;
+    color: $eerie-black;
+    margin-bottom: $spacing-xs;
+    transition: color $transition-base;
+
+    @include lg {
+        font-size: $font-size-2xl;
+    }
+}
+
+.cardDescription {
+    font-family: 'Inter', $font-family-base;
+    font-size: $font-size-sm;
+    font-weight: $font-weight-light;
+    color: $gray-green;
+    margin-bottom: $spacing-md;
+    line-height: $line-height-relaxed;
+}
+
+// Industry Features List
+.featuresList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    li {
+        font-family: 'Inter', $font-family-base;
+        font-size: $font-size-xs;
+        font-weight: $font-weight-light;
+        color: $gray-green;
+        padding: $spacing-xs 0;
+        border-bottom: 1px solid rgba($muted-sand, 0.5);
+
+        &:last-child {
+            border-bottom: none;
+        }
+    }
+}
+
+// Designed For Section
+.designedFor {
+    margin-top: $spacing-3xl;
+    text-align: center;
+    padding-top: $spacing-2xl;
+    border-top: 1px solid rgba($eerie-black, 0.1);
+}
+
+.designedForTitle {
+    font-family: 'Inter', $font-family-base;
+    font-size: $font-size-xs;
+    font-weight: $font-weight-medium;
+    letter-spacing: $letter-spacing-widest;
+    text-transform: uppercase;
+    color: $gray-green;
+    margin-bottom: $spacing-md;
+}
+
+.audienceList {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: $spacing-sm;
+}
+
+.audienceTag {
+    font-family: 'Inter', $font-family-base;
+    font-size: $font-size-xs;
+    font-weight: $font-weight-light;
+    letter-spacing: $letter-spacing-wide;
+    color: $eerie-black;
+    padding: $spacing-xs $spacing-md;
+    border: 1px solid rgba($eerie-black, 0.2);
+    background-color: rgba($off-white, 0.5);
+}
+
+// CTA Section
+.ctaSection {
+    margin-top: $spacing-2xl;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: $spacing-md;
+
+    @include md {
+        flex-direction: row;
+        justify-content: center;
+        gap: $spacing-lg;
+    }
+}
+
+.ctaButton {
+    display: inline-block;
+    font-family: 'Inter', $font-family-base;
+    font-size: $font-size-xs;
+    font-weight: $font-weight-medium;
+    letter-spacing: $letter-spacing-widest;
+    text-transform: uppercase;
+    color: $off-white;
+    background-color: $eerie-black;
+    padding: $spacing-sm $spacing-xl;
+    text-decoration: none;
+    transition: all $transition-base;
+
+    &:hover {
+        background-color: $burnt-maroon;
+    }
+}
+
+.ctaLink {
+    font-family: 'Inter', $font-family-base;
+    font-size: $font-size-sm;
+    font-weight: $font-weight-light;
+    color: $gray-green;
+    text-decoration: none;
+    transition: color $transition-base;
+
+    &:hover {
+        color: $burnt-maroon;
+    }
+}

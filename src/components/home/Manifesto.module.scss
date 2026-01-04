@@ -1,0 +1,161 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.manifesto {
+    padding: $spacing-4xl $spacing-md;
+    background-color: $off-white;
+
+    @include lg {
+        padding: $spacing-4xl * 1.5 $spacing-xl;
+    }
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.label {
+    display: block;
+    font-family: 'Inter', $font-family-base;
+    font-size: $font-size-xs;
+    font-weight: $font-weight-medium;
+    letter-spacing: $letter-spacing-widest;
+    text-transform: uppercase;
+    color: $burnt-maroon;
+    margin-bottom: $spacing-2xl;
+}
+
+.quote {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: $font-size-xl;
+    font-style: italic;
+    font-weight: 300;
+    line-height: 1.5;
+    color: $eerie-black;
+    margin: 0 0 $spacing-xl;
+
+    @include md {
+        font-size: $font-size-2xl;
+    }
+
+    @include lg {
+        font-size: 2.75rem;
+        line-height: 1.4;
+    }
+}
+
+.divider {
+    width: 60px;
+    height: 1px;
+    background-color: $burnt-maroon;
+    margin: 0 auto $spacing-xl;
+    transform-origin: center;
+}
+
+.body {
+    p {
+        font-family: 'Inter', $font-family-base;
+        font-size: $font-size-base;
+        font-weight: $font-weight-light;
+        line-height: $line-height-relaxed;
+        color: $gray-green;
+        margin-bottom: $spacing-md;
+
+        @include md {
+            font-size: $font-size-md;
+        }
+
+        &:last-child {
+            margin-bottom: 0;
+        }
+
+        em {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-style: italic;
+            font-weight: 500;
+            color: $burnt-maroon;
+        }
+    }
+}
+
+.signature {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: $font-size-lg;
+    font-style: italic;
+    font-weight: 400;
+    color: $gray-green;
+    margin-top: $spacing-2xl;
+    letter-spacing: $letter-spacing-wide;
+}
+
+// Industry Statement Block
+.industryBlock {
+    margin-top: $spacing-4xl;
+    padding-top: $spacing-3xl;
+    border-top: 1px solid rgba($muted-sand, 0.8);
+    text-align: left;
+
+    @include lg {
+        text-align: center;
+    }
+}
+
+.industryTitle {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: $font-size-xl;
+    font-weight: 400;
+    letter-spacing: $letter-spacing-wide;
+    color: $eerie-black;
+    margin-bottom: $spacing-md;
+
+    @include lg {
+        font-size: $font-size-2xl;
+    }
+}
+
+.industryBody {
+    font-family: 'Inter', $font-family-base;
+    font-size: $font-size-base;
+    font-weight: $font-weight-light;
+    line-height: $line-height-relaxed;
+    color: $gray-green;
+    margin-bottom: $spacing-lg;
+    max-width: 700px;
+
+    @include lg {
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+.servicesList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $spacing-sm $spacing-lg;
+    list-style: none;
+    padding: 0;
+    justify-content: flex-start;
+
+    @include lg {
+        justify-content: center;
+    }
+
+    li {
+        font-family: 'Inter', $font-family-base;
+        font-size: $font-size-xs;
+        font-weight: $font-weight-medium;
+        letter-spacing: $letter-spacing-wider;
+        text-transform: uppercase;
+        color: $burnt-maroon;
+        padding: $spacing-xs $spacing-sm;
+        border: 1px solid rgba($burnt-maroon, 0.3);
+
+        &::before {
+            content: '✓';
+            margin-right: $spacing-xs;
+            opacity: 0.7;
+        }
+    }
+}

@@ -1,0 +1,86 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+// Banner
+.banner {
+    position: fixed;
+    top: 68px; // Below navbar + studio text
+    left: 0;
+    right: 0;
+    z-index: 999;
+    background: rgba(30, 30, 30, 0.95);
+    backdrop-filter: blur(8px);
+    padding: 5px 0;
+    overflow: hidden;
+    opacity: 0;
+    transform: translateY(-5px);
+    transition: all 0.3s;
+
+    &.visible {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    &::before,
+    &::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        width: 40px;
+        z-index: 2;
+    }
+
+    &::before {
+        left: 0;
+        background: linear-gradient(to right, rgba(30, 30, 30, 0.95), transparent);
+    }
+
+    &::after {
+        right: 0;
+        background: linear-gradient(to left, rgba(30, 30, 30, 0.95), transparent);
+    }
+
+    @include md {
+        top: 72px;
+        padding: 6px 0;
+    }
+
+    @include lg {
+        top: 78px;
+    }
+}
+
+.track {
+    display: flex;
+    gap: 20px;
+    white-space: nowrap;
+
+    @include md {
+        gap: 24px;
+    }
+}
+
+.text {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 10px;
+    font-weight: 300;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.85);
+
+    @include md {
+        font-size: 11px;
+        letter-spacing: 0.15em;
+    }
+}
+
+.dot {
+    font-size: 5px;
+    color: $burnt-maroon;
+    opacity: 0.6;
+
+    @include md {
+        font-size: 6px;
+    }
+}

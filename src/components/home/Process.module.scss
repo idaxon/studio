@@ -1,0 +1,201 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.section {
+    position: relative;
+    height: 300vh; // Extended height for scroll animation
+    background-color: $off-white;
+}
+
+.stickyContainer {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: $spacing-xl $spacing-md;
+    overflow: hidden;
+
+    @include lg {
+        padding: $spacing-2xl $spacing-xl;
+    }
+}
+
+.header {
+    text-align: center;
+    margin-bottom: $spacing-xl;
+
+    @include lg {
+        margin-bottom: $spacing-2xl;
+    }
+}
+
+.label {
+    display: block;
+    font-family: 'Inter', $font-family-base;
+    font-size: $font-size-xs;
+    font-weight: $font-weight-medium;
+    letter-spacing: $letter-spacing-widest;
+    text-transform: uppercase;
+    color: $burnt-maroon;
+    margin-bottom: $spacing-sm;
+}
+
+.title {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: $font-size-2xl;
+    font-weight: 300;
+    letter-spacing: $letter-spacing-wide;
+    color: $eerie-black;
+
+    @include lg {
+        font-size: $font-size-3xl;
+    }
+}
+
+// Progress bar
+.progressBar {
+    width: 200px;
+    height: 2px;
+    background-color: rgba($muted-sand, 0.5);
+    margin: 0 auto $spacing-2xl;
+    overflow: hidden;
+
+    @include lg {
+        width: 300px;
+    }
+}
+
+.progressFill {
+    width: 100%;
+    height: 100%;
+    background-color: $burnt-maroon;
+    transform-origin: left;
+}
+
+// Steps viewport and track
+.stepsViewport {
+    width: 100%;
+    overflow: hidden;
+}
+
+.stepsTrack {
+    display: flex;
+    width: 300%; // 3 steps × 100%
+}
+
+.step {
+    flex: 0 0 33.333%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: $spacing-lg;
+    position: relative;
+
+    @include lg {
+        padding: $spacing-xl;
+    }
+}
+
+.stepInner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    max-width: 400px;
+
+    @include lg {
+        flex-direction: row;
+        text-align: left;
+        max-width: 500px;
+        gap: $spacing-xl;
+    }
+}
+
+.stepNumber {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: $font-size-2xl;
+    font-weight: 300;
+    color: $burnt-maroon;
+    border: 1px solid rgba($burnt-maroon, 0.3);
+    border-radius: 50%;
+    margin-bottom: $spacing-lg;
+    flex-shrink: 0;
+
+    @include lg {
+        width: 100px;
+        height: 100px;
+        font-size: $font-size-3xl;
+        margin-bottom: 0;
+    }
+}
+
+.stepContent {
+    flex: 1;
+}
+
+.stepTitle {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: $font-size-xl;
+    font-weight: 400;
+    letter-spacing: $letter-spacing-wide;
+    color: $eerie-black;
+    margin-bottom: $spacing-sm;
+
+    @include lg {
+        font-size: $font-size-2xl;
+    }
+}
+
+.stepDescription {
+    font-family: 'Inter', $font-family-base;
+    font-size: $font-size-sm;
+    font-weight: $font-weight-light;
+    line-height: $line-height-relaxed;
+    color: $gray-green;
+
+    @include lg {
+        font-size: $font-size-base;
+    }
+}
+
+// Connector line between steps
+.connector {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    width: 60px;
+    height: 1px;
+    background: linear-gradient(90deg, $burnt-maroon, rgba($burnt-maroon, 0.3));
+    transform: translateY(-50%);
+
+    @include lg {
+        width: 100px;
+    }
+}
+
+// Step indicators
+.indicators {
+    display: flex;
+    justify-content: center;
+    gap: $spacing-sm;
+    margin-top: $spacing-xl;
+}
+
+.indicator {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: $burnt-maroon;
+
+    @include lg {
+        width: 10px;
+        height: 10px;
+    }
+}
