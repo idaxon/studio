@@ -8,14 +8,15 @@ export default function Hero() {
     return (
         <section className={styles.hero}>
             <div className={styles.imageWrapper}>
-                <Image
-                    src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1920&h=1080&fit=crop"
-                    alt="Hand-painted textile artistry"
-                    fill
-                    priority
-                    className={styles.image}
-                    sizes="100vw"
-                />
+                <video
+                    autoPlay
+                    muted
+                    loop
+                    playsInline
+                    className={styles.video}
+                >
+                    <source src="/videos/homepage.mp4" type="video/mp4" />
+                </video>
                 <div className={styles.overlay}></div>
             </div>
 
@@ -25,22 +26,9 @@ export default function Hero() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 1.2, delay: 0.3, ease: 'easeOut' }}
             >
-                <svg
-                    className={styles.script}
-                    viewBox="0 0 500 100"
-                    fill="none"
-                    xmlns="http://www.w3.org/2000/svg"
-                >
-                    <text
-                        x="50%"
-                        y="50%"
-                        dominantBaseline="middle"
-                        textAnchor="middle"
-                        className={styles.scriptText}
-                    >
-                        the beauty of imperfection
-                    </text>
-                </svg>
+                <h1 className={styles.title}>
+                    the beauty of imperfection
+                </h1>
             </motion.div>
 
             <motion.div
